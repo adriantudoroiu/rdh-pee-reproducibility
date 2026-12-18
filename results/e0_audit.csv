@@ -1,0 +1,154 @@
+id,year,title,large_set,kodak,lena,classical,stat_test,aux_info,code,payload_10k,n_images,large_any
+W197441923,2012,Improved rhombus interpolation for reversible watermarking by difference expansion,False,False,True,True,False,False,False,False,,False
+W2405538131,2014,Three stages prediction-error expansion reversible watermarking,False,False,True,True,False,False,False,False,6.0,False
+W2897680621,2018,A Reversible Watermark With a New Overflow Solution,False,False,True,True,False,True,False,False,,False
+W3092793669,2020,Reversible Watermarking in Deep Convolutional Neural Networks for Integrity Authentication,False,False,False,False,False,False,False,False,50.0,False
+W2253303612,2014,A Prediction-Based Reversible Watermarking For Mri Images,False,False,False,False,False,True,False,False,,False
+W1922405126,2011,Securing Biometric Images using Reversible Watermarking,False,False,False,False,False,False,False,False,,False
+W2734603460,2016,Reversible Watermarking with Adaptive Embedding Threshold Matrix,False,False,True,True,False,True,False,False,4.0,False
+W2313929026,2012,Intelligent Modified Difference Expansion for Reversible Watermarking,False,False,True,False,False,True,False,False,,False
+W3017631005,2020,Prediction-Based Reversible Watermarking of CT Scan Images for Content Authentication and Copyright Protection,False,False,True,False,False,True,False,False,850.0,True
+W2905338010,2018,ROI-based reversible watermarking scheme for ensuring the integrity and authenticity of DICOM MR images,False,False,False,False,False,True,False,False,16463.0,True
+W2775717838,2017,A novel Diamond-Mean predictor for reversible watermarking of images,False,False,True,True,False,True,False,False,4.0,False
+W2945338307,2019,Reversible data hiding based on reducing invalid shifting of pixels in histogram shifting,False,False,True,True,False,True,False,False,6.0,False
+W2783614016,2018,Ensemble Reversible Data Hiding,False,False,True,True,False,True,False,False,6.0,False
+W2339885529,2006,Reversible Data Hiding and Reversible Authentication Watermarking for Binary Images,False,False,False,False,False,True,False,False,,False
+W3098051720,2016,PPE-Based Reversible Data Hiding,False,False,True,True,False,True,False,True,,False
+W2939900654,2019,Reversible Data Hiding With Image Enhancement Using Histogram Shifting,True,False,True,True,False,True,False,False,8.0,True
+W2033813193,2010,An Efficient Prediction-and-Shifting Embedding Technique for High Quality Reversible Data Hiding,False,True,True,True,False,True,False,False,6.0,False
+W2560016511,2016,Reversible data hiding using least square predictor via the LASSO,False,False,True,True,False,True,False,True,8.0,False
+W3022376446,2008,Reversible Data Hiding and Reversible Authentication Watermarking for Binary Images,False,False,False,False,False,False,False,False,,False
+W3000534541,2020,Color Image Reversible Data Hiding With Double-Layer Embedding,True,True,False,True,False,True,False,False,8.0,True
+W4226190554,2022,A Prediction Error Nonlinear Difference Expansion Reversible Watermarking for Integrity and Authenticity of DICOM Medical Images,False,False,False,False,False,True,False,False,,False
+W2036368450,2011,A new difference expansion transform in triplets for reversible data hiding,False,False,True,False,False,True,False,False,,False
+W3140676164,2021,Reversible difference expansion multi-layer data hiding technique for medical images,False,False,False,False,False,True,False,False,,False
+W3118629015,2021,Reversible Data Hiding Using Hybrid Method of Difference Expansion on Medical Image,False,False,False,False,False,True,False,False,,False
+W4410988021,2025,Reversible data hiding with selective bits difference expansion and modulus function,False,False,False,True,False,True,True,False,6.0,False
+W1541916568,2013,Embedding of Blink Frequency in Electrooculography Signal using Difference Expansion based Reversible Watermarking Technique,False,False,False,False,False,False,False,False,,False
+W4404580786,2024,Enhanced reversible data hiding using difference expansion and modulus function with selective bit blocks in images,False,False,False,False,False,True,False,False,,False
+W2964983642,2019,Reversible data hiding method by extending reduced difference expansion,False,False,False,False,False,True,False,False,,False
+W4400698663,2024,Block-based optimization for enhancing reversible watermarking using reduce difference expansion,False,False,False,True,False,True,False,False,,False
+W7017161865,2014,Adaptive Reversible Data Hiding via Integer-to-Integer Subband Transform and Adaptive Generalized Difference Expansion Method,False,False,True,True,False,True,False,False,7.0,False
+W1970888042,2013,Adaptive Reversible Data Hiding via Integer-to-Integer Subband Transform and Adaptive Generalized Difference Expansion Method,False,False,True,True,False,True,False,False,7.0,False
+W2907504581,2018,Reversible Data Hiding based on Improved Reduced Difference Expansion and Multi-layer Recursive Embedding,False,False,True,True,False,True,False,False,,False
+W4401047734,2024,A reversible-zero watermarking scheme for medical images,False,False,False,False,False,True,False,False,34.0,False
+W2142725494,2009,Authentication And Data Hiding Using A Reversible Roi-Based Watermarking Scheme For Dicom Images,False,False,False,False,False,True,False,False,3.0,False
+W4407775297,2024,Reversible Image Authentication Method Based on Pre-ordered IPVO,False,False,False,True,False,False,False,False,,False
+W4291993657,2022,Reversible data hiding with dual pixel-value-ordering and minimum prediction error expansion,False,False,True,True,False,True,False,True,,False
+W4400159035,2024,Improving Prediction Error Expansion with Regression Using Mirror Embedding for Reversible ECG Steganography,False,False,False,False,False,False,False,False,,False
+W4221160867,2022,Reversible data hiding with dual pixel-value-ordering and1minimum prediction error expansion,False,False,True,True,False,True,False,True,,False
+W2997780046,2019,A reversible watermarking for DNA sequence using an adaptive least square prediction error expansion,False,False,False,False,False,True,False,False,,False
+W2102139863,2014,An Information Hiding Scheme Based on Pixel-Value-Ordering and Prediction-Error Expansion with Reversibility,False,False,True,True,False,True,False,False,,False
+W1889994414,2015,Non-integer expansion embedding techniques for reversible image watermarking,False,True,True,True,False,True,False,False,28.0,False
+W4379055444,2023,Reversible data hiding based on histogram and prediction error for sharing secret data,False,False,False,True,True,True,False,False,,False
+W2962883960,2018,Non-Local Graph-Based Prediction for Reversible Data Hiding in Images,False,False,False,True,False,True,False,False,,False
+W2787963513,2018,Non-Local Graph-Based Prediction For Reversible Data Hiding In Images,False,False,False,True,False,True,False,False,,False
+W4409401676,2024,A HIGH-CAPACITY REVERSIBLE DATA HIDING SCHEME BASED ON PAIRWISE PEE AND EMD,False,False,True,False,False,True,False,False,,False
+W2083836657,2015,ROI-Based Reversible Data Hiding Scheme for Medical Images with Tamper Detection,False,False,False,False,False,True,False,False,3.0,False
+W2511575521,2016,Optimal Gaussian Weight Predictor and Sorting Using Genetic Algorithm for Reversible Watermarking Based on PEE and HS,False,False,True,True,False,True,False,True,6.0,False
+W3215741326,2021,ADHAAR: A reliable Data Hiding techniques with (NNP2) Algorithmic Approach using X-ray images,False,False,False,False,False,True,False,False,,False
+W1655952500,2010,Reversible Image data Hiding using Lifting wavelet Transform and Histogram Shifting,False,False,True,False,False,True,False,False,,False
+W2321146067,2014,Novel Prediction Error Based Reversible Data Hiding Method Using Histogram Shifting,False,False,True,True,False,True,False,False,6.0,False
+W3167728844,2021,Reversible Data Hiding using Block-wise Histogram Shifting and Run-length Encoding,False,False,False,True,False,True,False,False,,False
+W3137069043,2021,Secured Reversible Data Hiding using Histogram Shifting Method,False,False,False,False,False,False,False,False,7.0,False
+W2948515373,2019,Adaptive Reversible Data Hiding Scheme for Digital Images Based on Histogram Shifting,False,False,True,True,False,True,False,True,,False
+W3036865681,2020,A Reversible Data Hiding Based on Histogram Shifting of Prediction Errors for Two-Tier Medical Images,False,False,True,True,False,True,False,False,,False
+W2920382644,2019,Unconstraint Optimal Selection of Side Information for Histogram Shifting Based Reversible Data Hiding,False,False,True,True,False,True,False,False,,False
+W4312380166,2022,An application of non-dominated sorting genetic algorithm for reversible data hiding based on histogram shifting in neuroimages,False,False,True,True,True,False,False,False,,False
+W2807364619,2018,A new multilevel reversible bit-planes data hiding technique based on histogram shifting of efficient compressed domain,False,False,True,True,False,True,False,False,6.0,False
+W4412472547,2025,An adaptive reversible data hiding scheme based on histogram shifting using decimal floating signed-digit stream,False,True,True,True,False,True,False,True,1000.0,True
+W4383001565,2022,Reversible Data Hiding with Contrast Enhancement Using Bi-histogram Shifting and Image Adjustment for Color Images,False,True,False,False,False,True,False,False,,False
+W4361982698,2023,Adaptive reversible data hiding scheme based on prediction error histogram shifting to achieve high embedding capacity and keep image visual quality,False,False,True,True,False,False,False,False,6.0,False
+W2069555856,2012,Reversible Data Hiding Scheme Based on Maximum Histogram Gap of Image Blocks,False,False,True,True,False,True,False,False,4.0,False
+W2164747704,2012,Prediction-based Reversible Data Hiding Using Empirical Histograms in Images,False,False,True,True,False,True,False,False,,False
+W2011286416,2012,Histogram-based Reversible Data Hiding Based on Pixel Differences with Prediction and Sorting,False,False,True,True,False,True,False,False,6.0,False
+W7216493277,2018,Lossless Data Hiding based on Histogram Modification,False,False,True,False,False,True,False,False,,False
+W2945277847,2019,Histogram-based multilayer reversible data hiding method for securing secret data,False,False,True,True,False,True,False,False,,False
+W3133440001,2016,Reversible Data Hiding Based on Improved Multilevel Histogram Modification of Pixel Differences,False,False,False,False,False,True,False,False,,False
+W3025009420,2020,New High Capacity Reversible Data Hiding Using the Second-Order Difference Shifting,False,False,True,True,False,True,False,True,100.0,True
+W2945167815,2019,High-capacity reversible image steganography based on pixel value ordering,True,False,True,True,False,True,False,False,9074.0,True
+W3140589313,2019,Reversible Data Hiding Based on Pixel-Value-Ordering and Pixel Block Merging Strategy,False,False,True,True,False,True,False,True,8.0,False
+W3034535981,2020,AN EFFECTIVE REVERSIBLE DATA HIDING METHOD BASED ON PIXEL-VALUE-ORDERING,False,False,True,True,False,True,False,True,,False
+W2974589941,2019,Reversible Data Hiding Scheme Based on Quad-Tree and Pixel Value Ordering,False,False,True,True,False,True,False,True,8.0,False
+W4312454809,2022,AN EFFICIENT REVERSIBLE DATA HIDING BASED ON IMPROVED PIXEL VALUE ORDERING METHOD,False,False,False,False,False,True,False,False,,False
+W3210568191,2020,Pixel Value Ordering Based Reversible Data Hiding with Novel MPBS Strategy,False,False,True,True,False,True,False,False,,False
+W4307857561,2022,Reversible Data Hiding Algorithm Based on Pixel Value Ordering and Edge Detection Mechanism,False,False,True,True,False,True,False,True,,False
+W2951469302,2019,REVERSIBLE DATA HIDING BASED ON PIXEL-BASED PIXEL VALUE ORDERING PREDICTOR AND EMD,False,False,False,False,False,False,False,False,,False
+W4408317774,2024,Increasing The Payload of Reversible Data Hiding Scheme Using Modified Pixel Value Ordering (PVO),False,False,False,False,False,True,False,False,,False
+W4415569774,2025,Enhanced Capacity Reversible Data Hiding Based on Pixel Value Ordering in Triple Stego Images,True,False,False,True,False,True,False,False,1338.0,True
+W2922442631,2019,Improved K-Pass Pixel Value Ordering Based Data Hiding,False,False,True,True,False,True,False,True,8.0,False
+W4413169007,2025,Color image reversible data hiding based on adaptive capacity allocation and pixel value similarity distance sorting,False,True,False,True,True,True,False,True,100.0,True
+W4396807530,2024,Reversible Data Hiding for Recursion-PVO Based on Pixels Selection,False,False,True,True,False,True,False,True,,False
+W4362241006,2022,A Novel Revesible Data Hiding based on Improved Pixel Value Ordering Method,False,False,False,False,False,True,False,False,,False
+W4415153048,2025,A hybrid steganography scheme with reduced difference expansion and pixel-value ordering,False,False,False,False,False,True,False,False,,False
+W4226461883,2022,New Reversible Data Hiding Algorithm Based on Edge Detection and PVO Mechanisms,False,False,True,True,False,True,False,True,11.0,False
+W4396814217,2024,An Improved Reversible Data Hiding Algorithm Based on Reconstructed Mapping for PVO-k,False,True,True,True,False,True,False,False,,False
+W2941471624,2018,An effective reversible data hiding algorithm using Huffman coding and pixel value prediction algorithm based on the similarity between adjacent pixel values,False,False,False,False,False,False,False,False,,False
+W3040146592,2020,Efficient Reversible Data Hiding Simultaneously Exploiting Adjacent Pixels,False,False,True,True,False,True,False,False,6.0,False
+W4246714565,2015,Reversible Watermarking using Histogram Shifting and Pixel Differences with Inverse S-scan order and Local Prediction,False,False,False,False,False,True,False,False,,False
+W2098599422,2009,A Contrast-Sensitive Reversible Visible Image Watermarking Technique,False,False,True,True,False,True,False,False,,False
+W4388541884,2023,An Improvemant of the IGEPVO-k Reversible Data Hiding Method,False,False,True,True,False,True,False,True,20000.0,True
+W4416750989,2025,A reversible watermarking algorithm based on complementary embedding of diamond pixel pairs,False,False,True,True,False,True,False,False,5.0,False
+W4388154054,2023,Reversible Watermark Algorithm Based on the Diamond Pixel Pairs Complementary Embedding,False,False,True,True,False,True,False,False,6.0,False
+W1834375478,2014,A New Reference Pixel Prediction for Reversible Data Hiding with Reduced Location Map,False,False,True,True,False,True,False,False,8.0,False
+W3136739828,2021,A Block Mean Insertion and Dual Stego Generation Based Embedding Strategy,True,False,False,True,False,True,False,False,499.0,True
+W2006541888,2010,Subjectively adapted high capacity lossless image data hiding based on prediction errors,False,False,True,True,False,True,False,False,,False
+W2012684236,2008,Reversible image data hiding based on gradient adjusted prediction,False,False,False,False,False,True,False,False,,False
+W2105777346,2010,Improved Lossless Embedding and Extraction - A Data Hiding Mechanism,False,False,True,True,False,True,False,False,2.0,False
+W1980922496,2011,Lossless image data embedding in plain areas,False,False,True,True,False,True,False,False,,False
+W4416912985,2025,Reversible Data Hiding Using Image-Based Authentication,False,False,False,False,False,True,False,False,,False
+arXiv:1507.08075v1,2015,Low Bit-Rate and High Fidelity Reversible Data Hiding,False,False,True,True,False,True,False,False,,False
+arXiv:2206.03838v2,2022,Efficient reversible data hiding via two layers of double-peak embedding,True,False,True,True,False,True,False,False,8.0,True
+arXiv:1801.04747v4,2018,Ensemble Reversible Data Hiding,False,False,True,True,False,True,False,False,6.0,False
+arXiv:2405.04068v2,2024,An Improved Reversible Data Hiding Algorithm Based on Reconstructed Mapping for PVO-k,False,True,True,True,False,True,False,False,,False
+arXiv:2301.01420v1,2023,Improved CNN Prediction Based Reversible Data Hiding,True,False,True,True,False,False,False,True,1000.0,True
+arXiv:1907.05129v2,2019,Sorting Methods and Adaptive Thresholding for Histogram Based Reversible Data Hiding,False,False,True,True,False,True,False,False,6.0,False
+arXiv:1908.05965v1,2019,Adaptive Embedding Pattern for Grayscale-Invariance Reversible Data Hiding,False,False,True,True,False,True,False,False,4.0,False
+arXiv:1605.02605v1,2016,Efficient Reversible Data Hiding Algorithms Based on Dual Prediction,False,False,True,True,False,True,False,False,1000.0,True
+arXiv:1604.04984v5,2016,Prediction-error of Prediction Error (PPE)-based Reversible Data Hiding,False,False,True,True,False,True,False,True,,False
+arXiv:1905.05365v1,2019,Reversible data hiding based on reducing invalid shifting of pixels in histogram shifting,False,False,True,True,False,True,False,False,6.0,False
+arXiv:1712.06240v1,2017,Minimizing Embedding Distortion with Weighted Bigraph Matching in Reversible Data Hiding,False,False,False,False,False,False,False,False,,False
+arXiv:1802.06935v1,2018,Non-Local Graph-Based Prediction For Reversible Data Hiding In Images,False,False,False,True,False,True,False,False,,False
+arXiv:2202.08100v1,2022,Reversible data hiding with dual pixel-value-ordering and1minimum prediction error expansion,False,False,True,True,False,True,False,True,,False
+S2:01d4111f7b713ac681e7a894416159a75059fc83,2026,A Competitive Parallel Animated Oat Optimization Algorithm for Reversible Digital Watermarking#,False,False,False,True,True,True,True,True,,False
+W2768149232,2017,High Capacity Reversible Data Hiding with Contrast Enhancement,False,False,True,True,False,True,False,False,,False
+W2526256992,2016,Reversible Data Hiding Based On Multiple Histograms Modification,False,False,True,False,False,True,False,False,,False
+W2035735873,2015,High-fidelity reversible data hiding scheme based on multi-predictor sorting and selecting mechanism,False,False,True,True,False,True,False,False,6.0,False
+W4256293303,2020,Taylor expansion based stereo image reversible data hiding,False,False,False,False,False,True,False,False,,False
+W2999666522,2020,Reversible Data Hiding Based on Structural Similarity Block Selection,False,False,True,True,False,True,False,False,6.0,False
+W4381330299,2023,High Capacity Reversible Data Hiding with Optimal Bit Allocation,False,False,False,False,False,True,False,False,100.0,True
+W7154610938,2026,Dual-prediction and adaptive complexity for reversible watermarking of color images,False,True,True,True,False,True,False,True,,False
+W4411823484,2025,DCT-based Robust Reversible Watermarking Technique based on histogram Modification,False,False,True,True,False,True,False,False,,False
+W2735572236,2014,Unified data Embedding and Scrambling Advancement in Reversible Watermarking,False,False,False,False,False,True,False,False,7.0,False
+W2399391707,2015,A Lossless Data Hiding Strategy Based on Two-Dimensional Side-Match Predictions,False,False,True,True,False,False,False,False,5.0,False
+W4393388068,2024,An Effective Multiple-Bit Data Abstraction and Lossless Retrieval without Shifting,False,False,False,False,False,True,False,False,,False
+W2494244364,2016,Reversible Data Hiding Using a Piecewise Autoregressive Predictor Based on Two-stage Embedding,False,False,True,True,False,True,False,True,9.0,False
+W4313855964,2023,On the predictability in reversible steganography,True,False,True,True,False,False,False,False,,True
+W4221142092,2022,Bayesian Neural Networks for Reversible Steganography,True,False,False,False,False,True,False,False,,True
+W4287120154,2023,Deep Learning for Predictive Analytics in Reversible Steganography,True,False,False,False,False,True,False,False,,True
+W3170308441,2021,Deep Learning for Reversible Steganography: Principles and Insights.,True,False,True,True,False,True,False,False,,True
+W2999801974,2020,A Reversible Steganography Method With Statistical Features Maintained Based on the Difference Value,False,False,True,True,False,True,False,False,4.0,False
+W4407900576,2025,Restoration-Enhanced Reversible Information Steganography Network for CT Images in the Internet of Medical Things,False,False,False,False,False,True,False,False,3.0,False
+W4361022323,2023,Colour image steganography through channel transformation approach,False,False,True,True,False,False,False,False,6.0,False
+W2575591755,2016,A High-Quality Reversible Image Authentication Scheme Based on Adaptive PEE for Digital Images,False,False,True,True,False,True,False,False,7.0,False
+W2252672796,2015,Reversible Data Hiding and Reversible Authentication Watermarking for Binary Images DOI: 10.14209/jcis.2008.4,False,False,False,False,False,False,False,False,,False
+W2932343933,2015,"High Capacity, Reversible Data Hiding Using CDCSAlong with Medical Image Authentication",False,False,False,False,False,False,False,False,,False
+W4409831783,2025,Reversible Data Hiding Algorithms in Securing Digital Image Artwork,False,False,False,False,False,True,False,False,12.0,False
+W2913978226,2019,Comparison Of Reversible Image Watermarking Methods Based On Prediction-Errors,False,False,True,False,False,True,False,False,,False
+W4387655407,2023,Secure medical image watermarking based on reversible data hiding with Arnold's cat map,False,False,False,False,False,True,False,False,4.0,False
+W2591597674,2016,Reversible Data Hiding Based on Image Interpolation with a Secret Message Reduction Strategy,True,False,True,True,False,True,False,False,1338.0,True
+W4392237689,2024,High capacity reversible data hiding in radiographic images with optimal bit allocation,True,True,True,True,False,True,False,False,100.0,True
+W2590649317,2015,"A New (n, n)-threshold Reversible Secret Image Sharing Using Histogram Shifting",False,False,True,True,False,True,False,False,6.0,False
+W7164831176,2026,Adaptive XOR-based causal prediction for lightweight and fully reversible data hiding,False,False,False,False,False,True,False,False,200.0,True
+W4394965922,2024,Multiple Perspective of Multipredictor Mechanism and Multihistogram Modification for High-Fidelity Reversible Data Hiding,True,False,True,True,False,True,False,True,200.0,True
+W4205883474,2021,Near Hue-Preserving Reversible Contrast and Saturation Enhancement Using Histogram Shifting,False,True,False,False,False,True,False,False,24.0,False
+W2524251072,2016,Reversible Data Hiding in Block Truncation Coding Compressed Images Using Quantization Level Swapping and Shifting,False,False,True,True,False,True,False,True,8.0,False
+W4414670250,2025,Efficient Joint Coding and Reversible Data Hiding for AMBTC Images Using Comprehensive Prediction and Dynamic Encoding,False,False,True,True,False,False,False,False,200.0,True
+W4400651547,2024,Fortifying Patient Data Security in the Digital Era: A Two-Layer Approach with Data Hiding and Electrocardiogram,False,False,True,True,False,True,False,False,6.0,False
+W3013768210,2020,"A high capacity reversible data hiding through multi-directional gradient prediction, non-linear regression analysis and embedding selection",False,False,True,True,False,True,False,True,1000.0,True
+W2104070476,2012,Reversible Image Data Hiding Using Predictive Coding Technique Based on Steganograpic Scheme,False,False,False,False,False,False,False,False,,False
+W2081957982,2012,Improved Histogram Shifting Technique for Low Payload Embedding by Using a Rate-Distortion Model and Optimal Side Information Selection,False,False,True,True,False,True,False,False,,False
+S2:76bef0be92914306a1b1b51cefde89f4630129cf,2016,An efficient multi-predictor reversible data hiding algorithm based on performance evaluation of different prediction schemes,False,False,True,True,True,True,False,False,1438.0,True
+DOAJ:304af9c3a6d64afd9db764f676b818d5,2025,Adaptive Reversible Data Hiding Scheme Based on Novel Cascading Prediction Error Histogram Shifting Using Decimal Floating Stream,False,False,True,True,False,False,False,False,6.0,False
+HAL:1397279,2014,High-Quality Reversible Data Hiding Approach Based on Evaluating Multiple Prediction Methods,False,False,True,True,False,True,False,False,,False
+S2:6a05efa70f211f00771d5bac59793b6494c7f09e,2026,THE USE OF DIFFERENCE COLOUR MODELS WITH COMPONENT DIFFERENCE OFFSETS TO IMPROVE THE COMPRESSION OF PNG IMAGES,False,False,True,False,False,True,False,False,,False

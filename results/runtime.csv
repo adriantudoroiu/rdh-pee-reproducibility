@@ -1,0 +1,109 @@
+image,engine,payload,enc_s,dec_s,exact
+1,"Raster PEE, COND (real bitstream)",0.1 bpp,0.03433375002350658,0.0029724579653702676,True
+1,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.6440672499593347,0.022753500030376017,True
+1,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.8415112920338288,0.02310099999886006,True
+1,Ma et al. [8] (real bitstream),"10,000 bits",0.03527225001016632,0.00767566601280123,True
+10,"Raster PEE, COND (real bitstream)",0.1 bpp,0.0060835000476799905,0.0017895419732667506,True
+10,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.16702945798169822,0.022353375039529055,True
+10,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.5141292500193231,0.02067479200195521,True
+10,Ma et al. [8] (real bitstream),"10,000 bits",0.03489266597898677,0.005908666993491352,True
+10,PVO (encoder + decoder),"10,000 bits",6.699854208971374,,True
+10,IPVO (encoder + decoder),"10,000 bits",0.22247816604794934,,True
+100,"Raster PEE, COND (real bitstream)",0.1 bpp,0.0027487079496495426,0.0007476659957319498,True
+100,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.044108083995524794,0.018250917026307434,True
+100,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.2926188330166042,0.01835191698046401,True
+100,Ma et al. [8] (real bitstream),"10,000 bits",0.02947566704824567,0.0009694999898783863,True
+100,PVO (encoder + decoder),"10,000 bits",0.15914287499617785,,True
+100,IPVO (encoder + decoder),"10,000 bits",0.15959691698662937,,True
+1000,"Raster PEE, COND (real bitstream)",0.1 bpp,0.029130417038686574,0.0015686249826103449,True
+1000,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.33843183401040733,0.019920916995033622,True
+1000,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.7274474580190144,0.020238833036273718,True
+1000,Ma et al. [8] (real bitstream),"10,000 bits",0.04029279202222824,0.0100584999890998,True
+1000,IPVO (encoder + decoder),"10,000 bits",0.15972762502497062,,True
+10000,"Raster PEE, COND (real bitstream)",0.1 bpp,0.005019084026571363,0.0014545000158250332,True
+10000,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.17107587499776855,0.019258374988567084,True
+10000,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.45669149997411296,0.0195129580097273,True
+10000,Ma et al. [8] (real bitstream),"10,000 bits",0.0361522079911083,0.008036167011596262,True
+10000,PVO (encoder + decoder),"10,000 bits",0.16761283401865512,,True
+10000,IPVO (encoder + decoder),"10,000 bits",0.17733816703548655,,True
+1001,"Raster PEE, COND (real bitstream)",0.1 bpp,0.0037871249951422215,0.0010639579850248992,True
+1001,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.5320783749921247,0.016501833975780755,True
+1001,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.8921079590218142,0.016831542016007006,True
+1001,Ma et al. [8] (real bitstream),"10,000 bits",0.03489041602006182,0.007739415974356234,True
+1001,PVO (encoder + decoder),"10,000 bits",0.13154912501340732,,True
+1001,IPVO (encoder + decoder),"10,000 bits",0.13009712501661852,,True
+1002,"Raster PEE, COND (real bitstream)",0.1 bpp,0.003080959024373442,0.0008895409991964698,True
+1002,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.06090416701044887,0.01713754201773554,True
+1002,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.30932483298238367,0.01722554099978879,True
+1002,Ma et al. [8] (real bitstream),"10,000 bits",0.0320363329956308,0.005061874981038272,True
+1002,PVO (encoder + decoder),"10,000 bits",0.14102450001519173,,True
+1002,IPVO (encoder + decoder),"10,000 bits",0.14211362501373515,,True
+1003,"Raster PEE, COND (real bitstream)",0.1 bpp,0.022280666045844555,0.0032415000023320317,True
+1003,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.2306870419997722,0.020724000001791865,True
+1003,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.6033457079902291,0.020681667025201023,True
+1003,Ma et al. [8] (real bitstream),"10,000 bits",0.04071308398852125,0.00963437499012798,True
+1003,PVO (encoder + decoder),"10,000 bits",0.16802570800064132,,True
+1003,IPVO (encoder + decoder),"10,000 bits",0.18071854102890939,,True
+1004,"Raster PEE, COND (real bitstream)",0.1 bpp,0.06331929098814726,0.0022630420280620456,True
+1004,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.7302850420237519,0.019965208019129932,True
+1004,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,1.0177024170407094,0.020124874950852245,True
+1004,Ma et al. [8] (real bitstream),"10,000 bits",0.04576462501427159,0.008864542003720999,True
+1004,IPVO (encoder + decoder),"10,000 bits",0.13555350003298372,,True
+1005,"Raster PEE, COND (real bitstream)",0.1 bpp,0.0478938749874942,0.0033579589799046516,True
+1005,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.6131377079873346,0.02231916697928682,True
+1005,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.9273466669837944,0.021597417013254017,True
+1005,Ma et al. [8] (real bitstream),"10,000 bits",0.043621874996460974,0.003206291003152728,True
+1007,"Raster PEE, COND (real bitstream)",0.1 bpp,0.002630457980558276,0.0007479580235667527,True
+1007,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.04562441603047773,0.01977066701510921,True
+1007,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.29195141699165106,0.019895332981832325,True
+1007,Ma et al. [8] (real bitstream),"10,000 bits",0.032066167041193694,0.0025716660311445594,True
+1007,PVO (encoder + decoder),"10,000 bits",0.17435829201713204,,True
+1007,IPVO (encoder + decoder),"10,000 bits",0.20002783398376778,,True
+1008,"Raster PEE, COND (real bitstream)",0.1 bpp,0.007134667015634477,0.001721791981253773,True
+1008,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.26644737500464544,0.019182667019777,True
+1008,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.592073125008028,0.019980167038738728,True
+1008,Ma et al. [8] (real bitstream),"10,000 bits",0.037561749981250614,0.008000500034540892,True
+1008,PVO (encoder + decoder),"10,000 bits",0.16358300001593307,,True
+1008,IPVO (encoder + decoder),"10,000 bits",0.1690910840407014,,True
+1009,"Raster PEE, COND (real bitstream)",0.1 bpp,0.015200749970972538,0.002389332978054881,True
+1009,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.22813116596080363,0.019803958013653755,True
+1009,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.5902387499809265,0.020672542043030262,True
+1009,Ma et al. [8] (real bitstream),"10,000 bits",0.03866337495855987,0.008490165986586362,True
+1009,PVO (encoder + decoder),"10,000 bits",0.17428375000599772,,True
+1009,IPVO (encoder + decoder),"10,000 bits",0.1849999999976717,,True
+101,"Raster PEE, COND (real bitstream)",0.1 bpp,0.00783962500281632,0.0031875830027274787,True
+101,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.1053855000063777,0.02148425002815202,True
+101,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.4693444169824943,0.022097749984823167,True
+101,Ma et al. [8] (real bitstream),"10,000 bits",0.03951754100853577,0.008995417039841413,True
+101,PVO (encoder + decoder),"10,000 bits",0.19746575003955513,,True
+101,IPVO (encoder + decoder),"10,000 bits",0.2106903750100173,,True
+1010,"Raster PEE, COND (real bitstream)",0.1 bpp,0.001727541966829449,0.0007306250045076013,True
+1010,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.1266913330182433,0.016710707976017147,True
+1010,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.4036067919805646,0.016847125021740794,True
+1010,Ma et al. [8] (real bitstream),"10,000 bits",0.028386499965563416,0.002782207971904427,True
+1010,PVO (encoder + decoder),"10,000 bits",0.13813274999847636,,True
+1010,IPVO (encoder + decoder),"10,000 bits",0.13648083398584276,,True
+1011,"Raster PEE, COND (real bitstream)",0.1 bpp,0.014300415990874171,0.002750334038864821,True
+1011,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.5790432080393657,0.018933125014882535,True
+1011,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,1.000017124984879,0.0189407910220325,True
+1011,Ma et al. [8] (real bitstream),"10,000 bits",0.03775925002992153,0.008776458038482815,True
+1011,PVO (encoder + decoder),"10,000 bits",0.15976770798442885,,True
+1011,IPVO (encoder + decoder),"10,000 bits",0.17389104200992733,,True
+1012,"Raster PEE, COND (real bitstream)",0.1 bpp,0.003042166994418949,0.0012989999959245324,True
+1012,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.048516000038944185,0.019010417046956718,True
+1012,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.30079770798329264,0.019140290969517082,True
+1012,Ma et al. [8] (real bitstream),"10,000 bits",0.03467320796335116,0.0063375000027008355,True
+1012,PVO (encoder + decoder),"10,000 bits",0.16464229096891358,,True
+1012,IPVO (encoder + decoder),"10,000 bits",0.1632687920355238,,True
+1013,"Raster PEE, COND (real bitstream)",0.1 bpp,0.002704499987885356,0.0007402910268865526,True
+1013,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.19241737498668954,0.01846637495327741,True
+1013,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.4887741249985993,0.018632874998729676,True
+1013,Ma et al. [8] (real bitstream),"10,000 bits",0.03471029200591147,0.0071946249809116125,True
+1013,PVO (encoder + decoder),"10,000 bits",0.16588774998672307,,True
+1013,IPVO (encoder + decoder),"10,000 bits",0.16527054202742875,,True
+1014,"Raster PEE, COND (real bitstream)",0.1 bpp,0.0029579580295830965,0.0008083329885266721,True
+1014,"Two-layer, MEAN (real bitstream)",0.3 bpp,0.4335579170146957,0.017425165977329016,True
+1014,"Two-layer, COND-OPT (real bitstream)",0.3 bpp,0.7550706249894574,0.017549249983858317,True
+1014,Ma et al. [8] (real bitstream),"10,000 bits",0.030329333036206663,0.003974666993599385,True
+1014,PVO (encoder + decoder),"10,000 bits",0.13615200005006045,,True
+1014,IPVO (encoder + decoder),"10,000 bits",0.1371660830336623,,True

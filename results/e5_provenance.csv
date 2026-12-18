@@ -1,0 +1,121 @@
+image,conversion,capacity,psnr_10k
+kodim01,PIL L (BT.601),57400,58.81
+kodim01,BT.601,57400,58.81
+kodim01,BT.709,56701,58.74
+kodim01,mean RGB,56660,58.7
+kodim01,green channel,55947,58.62
+kodim02,PIL L (BT.601),109634,60.69
+kodim02,BT.601,109633,60.69
+kodim02,BT.709,109623,60.7
+kodim02,mean RGB,107040,60.5
+kodim02,green channel,106458,59.86
+kodim03,PIL L (BT.601),153394,61.71
+kodim03,BT.601,153394,61.71
+kodim03,BT.709,152526,61.77
+kodim03,mean RGB,150994,61.65
+kodim03,green channel,150882,57.85
+kodim04,PIL L (BT.601),99911,60.15
+kodim04,BT.601,99911,60.15
+kodim04,BT.709,98636,60.08
+kodim04,mean RGB,98439,60.04
+kodim04,green channel,96287,58.43
+kodim05,PIL L (BT.601),64556,59.1
+kodim05,BT.601,64556,59.1
+kodim05,BT.709,64170,58.97
+kodim05,mean RGB,63175,58.97
+kodim05,green channel,64105,52.25
+kodim06,PIL L (BT.601),90648,63.29
+kodim06,BT.601,90652,63.29
+kodim06,BT.709,90364,63.47
+kodim06,mean RGB,84234,61.58
+kodim06,green channel,90545,
+kodim07,PIL L (BT.601),135788,61.02
+kodim07,BT.601,135781,61.03
+kodim07,BT.709,134932,61.06
+kodim07,mean RGB,133912,60.91
+kodim07,green channel,130968,60.77
+kodim08,PIL L (BT.601),54183,
+kodim08,BT.601,54185,
+kodim08,BT.709,54212,
+kodim08,mean RGB,51478,
+kodim08,green channel,54655,
+kodim09,PIL L (BT.601),98602,58.7
+kodim09,BT.601,98601,58.7
+kodim09,BT.709,97574,58.52
+kodim09,mean RGB,97904,58.65
+kodim09,green channel,95845,57.88
+kodim10,PIL L (BT.601),99613,56.93
+kodim10,BT.601,99613,56.93
+kodim10,BT.709,98221,56.81
+kodim10,mean RGB,97481,56.9
+kodim10,green channel,96280,54.35
+kodim11,PIL L (BT.601),92436,61.6
+kodim11,BT.601,92436,61.6
+kodim11,BT.709,91221,61.48
+kodim11,mean RGB,91358,61.52
+kodim11,green channel,90442,61.14
+kodim12,PIL L (BT.601),119056,61.04
+kodim12,BT.601,119066,61.04
+kodim12,BT.709,120393,61.48
+kodim12,mean RGB,114797,60.39
+kodim12,green channel,121841,50.62
+kodim13,PIL L (BT.601),36058,
+kodim13,BT.601,36053,
+kodim13,BT.709,36535,
+kodim13,mean RGB,33616,
+kodim13,green channel,38159,
+kodim14,PIL L (BT.601),62496,58.56
+kodim14,BT.601,62493,58.56
+kodim14,BT.709,62037,58.53
+kodim14,mean RGB,62123,58.57
+kodim14,green channel,61118,57.38
+kodim15,PIL L (BT.601),133492,57.36
+kodim15,BT.601,133482,57.35
+kodim15,BT.709,137506,57.82
+kodim15,mean RGB,124867,56.56
+kodim15,green channel,144296,
+kodim16,PIL L (BT.601),106743,61.22
+kodim16,BT.601,106755,61.22
+kodim16,BT.709,105421,61.16
+kodim16,mean RGB,104792,61.03
+kodim16,green channel,103630,58.92
+kodim17,PIL L (BT.601),99957,62.18
+kodim17,BT.601,99958,62.18
+kodim17,BT.709,98493,62.2
+kodim17,mean RGB,98379,62.2
+kodim17,green channel,96826,60.31
+kodim18,PIL L (BT.601),53835,55.55
+kodim18,BT.601,53844,55.55
+kodim18,BT.709,52832,55.4
+kodim18,mean RGB,53373,55.57
+kodim18,green channel,52122,54.21
+kodim19,PIL L (BT.601),80073,61.38
+kodim19,BT.601,80072,61.38
+kodim19,BT.709,79134,61.33
+kodim19,mean RGB,79046,61.37
+kodim19,green channel,77619,60.3
+kodim20,PIL L (BT.601),198295,
+kodim20,BT.601,198280,
+kodim20,BT.709,200757,
+kodim20,mean RGB,162756,
+kodim20,green channel,203040,
+kodim21,PIL L (BT.601),83006,58.53
+kodim21,BT.601,83009,58.53
+kodim21,BT.709,82365,58.4
+kodim21,mean RGB,79531,58.22
+kodim21,green channel,82203,53.3
+kodim22,PIL L (BT.601),74400,57.81
+kodim22,BT.601,74385,57.81
+kodim22,BT.709,73464,57.68
+kodim22,mean RGB,72917,57.61
+kodim22,green channel,71405,56.78
+kodim23,PIL L (BT.601),138811,59.14
+kodim23,BT.601,138826,59.14
+kodim23,BT.709,136862,58.98
+kodim23,mean RGB,137071,59.06
+kodim23,green channel,133110,58.26
+kodim24,PIL L (BT.601),102769,
+kodim24,BT.601,102768,
+kodim24,BT.709,102137,
+kodim24,mean RGB,100333,
+kodim24,green channel,102129,

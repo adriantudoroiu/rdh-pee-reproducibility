@@ -1,0 +1,13 @@
+stage,description,n
+identification,"Unique records from 12 bibliographic sources (54 query strings, 4-6 October 2026) and from the reference lists of retrieved full texts",10441
+screening_excluded,"Published outside 2005-2026",281
+screening_excluded,"Not on reversible or lossless data hiding (title and abstract)",3535
+screening_excluded,"Not on prediction, histogram shifting, difference expansion or PVO",4522
+screening_excluded,"Other domains: encrypted domain, JPEG, video, audio, 3D, sensor data, blockchain",672
+screening_excluded,"Surveys and reviews",24
+screened_in,"Records sought for retrieval of an open-access full text",1407
+not_retrieved,"No open-access full text available",1228
+assessed,"Full texts assessed for eligibility",179
+eligibility_excluded,"Too short or not machine-readable (e.g., scanned)",24
+eligibility_excluded,"Pass the rules when re-applied today but not selected when the audit was run",2
+included,"Papers included in the audit",153

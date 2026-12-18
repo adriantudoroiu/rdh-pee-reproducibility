@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+.venv/
+# test images are downloaded, not distributed
+data/kodak/
+data/kodak_color/
+data/sipi/
+data/sipi_color/
+data/boss/
+# local check runs
+results_check/
+results_ref/
+.pytest_cache/

@@ -1,0 +1,26 @@
+sample_index,id,year,title,in_scope,scope_note,lena_auto,lena_check,large_set_auto,large_set_check,n_images_auto_v1,n_images_check,note
+0,W3153592939,2021,Reversible Data Hiding based on Two-dimensional Histogram Shifting,False,H.264 video (abstract),False,,False,,,,
+1,W1834375478,2014,A New Reference Pixel Prediction for Reversible Data Hiding with Reduced Location Map,True,,True,agree,False,agree,8.0,correct (8),
+2,W4361022323,2023,Colour image steganography through channel transformation approach,True,,True,agree,False,agree,6.0,correct (6),colour images
+3,W7217956964,2026,SECURE REVERSABLE DATA HIDING USING EDGE AWARE AND MULTI MSB SELF-PREDICTION,False,encrypted domain,False,,True,,,,
+4,W2945167815,2019,High-capacity reversible image steganography based on pixel value ordering,True,,True,not checkable,True,agree,512.0,wrong in v1 (512); correct after fix (9074),8 test images + 9074 BOWS-2
+5,W7154610938,2026,Dual-prediction and adaptive complexity for reversible watermarking of color images,True,,True,agree,False,agree,,not extracted,
+6,W2035735873,2015,High-fidelity reversible data hiding scheme based on multi-predictor sorting and selecting mechanism,True,,True,agree,False,agree,6.0,not checkable,
+7,W4378233773,2023,Blockchain Enabled Interpolation Based Reversible Data Hiding Mechanism for Protecting Records,False,blockchain-oriented,True,,False,,6.0,,
+8,W3040146592,2020,Efficient Reversible Data Hiding Simultaneously Exploiting Adjacent Pixels,True,,True,agree,False,agree,6.0,correct (6),
+9,W4312454809,2022,AN EFFICIENT REVERSIBLE DATA HIDING BASED ON IMPROVED PIXEL VALUE ORDERING METHOD,True,,False,not checkable,False,agree,,not extracted,test images shown only in a figure
+10,W2787963513,2018,Non-Local Graph-Based Prediction For Reversible Data Hiding In Images,True,,False,agree,False,agree,,not extracted,"Airplane, Boat, Elaine, Lake"
+11,W4226461883,2022,New Reversible Data Hiding Algorithm Based on Edge Detection and PVO Mechanisms,True,,True,agree,False,agree,,missed in v1; correct after fix (11),'eleven standard images'
+12,DOAJ:304af9c3a6d64afd9db764f676b818d5,2025,Adaptive Reversible Data Hiding Scheme Based on Novel Cascading Prediction Error Histogram Shifting Using Decimal Floating Stream,True,,True,agree,False,agree,6.0,correct (6),
+13,W3013768210,2020,"A high capacity reversible data hiding through multi-directional gradient prediction, non-linear regression analysis and embedding selection",True,,True,agree,False,false negative,1000.0,correct (1000),6 USC-SIPI + 1000 images collected by the authors
+14,W4412472547,2025,An adaptive reversible data hiding scheme based on histogram shifting using decimal floating signed-digit stream,True,,True,not checkable,False,agree,1000.0,wrong (1000),only Airplane visible in the passages
+15,W7216493277,2018,Lossless Data Hiding based on Histogram Modification,True,,True,agree,False,agree,,not extracted,
+16,arXiv:2405.04068v2,2024,An Improved Reversible Data Hiding Algorithm Based on Reconstructed Mapping for PVO-k,True,,True,agree,False,agree,,not extracted,
+17,arXiv:2206.03838v2,2022,Efficient reversible data hiding via two layers of double-peak embedding,True,,True,agree,True,agree,8.0,not checkable,mentions real-world data sets
+18,W2011286416,2012,Histogram-based Reversible Data Hiding Based on Pixel Differences with Prediction and Sorting,True,,True,agree,False,agree,6.0,correct (6),
+19,W4415153048,2025,A hybrid steganography scheme with reduced difference expansion and pixel-value ordering,True,,False,agree,False,agree,,not extracted,medical images
+20,W2529843705,2016,Survey on reversible data hiding techniques,False,survey,True,,False,,8.0,,
+21,W2403038245,2014,A Lightweight Integrity Authentication Scheme based on Reversible Watermark for Wireless Body Area Networks,False,sensor data,False,,False,,,,
+22,arXiv:1712.06240v1,2017,Minimizing Embedding Distortion with Weighted Bigraph Matching in Reversible Data Hiding,True,,False,agree,False,agree,,not extracted,short version of a paper
+23,W2526256992,2016,Reversible Data Hiding Based On Multiple Histograms Modification,True,,True,agree,False,agree,,not extracted,
+24,W7154843787,2026,BLOCKCHAIN-INTEGRATED REVERSIBLE DATA HIDING SCHEME FOR SECURE OWNERSHIP AUTHENTICATION AND COPYRIGHT PROTECTION IN DIGITAL MEDIA,False,blockchain-oriented,False,,False,,,,

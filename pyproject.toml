@@ -1,0 +1,14 @@
+[project]
+name = "rdh-pee-reproducibility"
+version = "1.0.0"
+description = "Code and per-image results for a reproducibility study of predictor selection in PEE reversible data hiding"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = ["numba", "numpy", "pandas", "pillow", "scipy", "scikit-image", "matplotlib"]
+
+[tool.setuptools]
+packages = ["rdh"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

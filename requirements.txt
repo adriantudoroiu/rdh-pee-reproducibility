@@ -1,0 +1,8 @@
+# Versions used to produce the results of the paper (Python 3.11.17)
+numba==0.68.0
+numpy==2.4.6
+pandas==3.0.6
+pillow==12.3.0
+scipy==1.17.1
+scikit-image==0.26.0
+matplotlib==3.11.2

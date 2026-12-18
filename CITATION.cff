@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the per-image results, please cite the paper and this repository."
+title: "Evaluation Choices Behind Reported Gains: code and data for a reproducibility study of predictor selection in PEE reversible data hiding"
+date-released: 2026-12-18
+repository-code: "https://github.com/adriantudoroiu/rdh-pee-reproducibility"
+license: MIT
+type: software
+authors:
+  - family-names: Tudoroiu
+    given-names: Ionut Adrian
+    affiliation: "Valahia University of Targoviste"
+  - family-names: Gheorghe
+    given-names: Andrei Cosmin
+    affiliation: "Valahia University of Targoviste"
+  - family-names: Ivanovici
+    given-names: Traian-Daniel
+    affiliation: "Valahia University of Targoviste"
+  - family-names: Diaconu
+    given-names: Emil Mihai
+    affiliation: "Valahia University of Targoviste"
+keywords:
+  - reversible data hiding
+  - prediction-error expansion
+  - reproducibility
+  - predictor selection
+  - image processing
